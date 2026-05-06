@@ -1,0 +1,799 @@
+{
+  "projectId": "0091f7a1-14f6-425f-aee6-eddc29b30b81",
+  "source": "https://api.lovable.dev/projects/0091f7a1-14f6-425f-aee6-eddc29b30b81/git/files?ref=2b251a58bb8e24af91ca9ce28bec18a48683fc78",
+  "count": 132,
+  "files": [
+    {
+      "path": ".env",
+      "size": 350,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": ".gitignore",
+      "size": 253,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "size": 2149,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "bun.lock",
+      "size": 168473,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "bun.lockb",
+      "size": 198351,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "capacitor.config.ts",
+      "size": 376,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "components.json",
+      "size": 413,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "eslint.config.js",
+      "size": 789,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "size": 1571,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "package-lock.json",
+      "size": 339657,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "package.json",
+      "size": 2955,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 80,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "public/favicon.ico",
+      "size": 7645,
+      "contentType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "public/placeholder.svg",
+      "size": 3253,
+      "contentType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "public/robots.txt",
+      "size": 160,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/App.css",
+      "size": 606,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/App.tsx",
+      "size": 1233,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/AIChat.tsx",
+      "size": 15136,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/CodeEditor.tsx",
+      "size": 9486,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/CollaborationPanel.tsx",
+      "size": 4903,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/CommandPalette.tsx",
+      "size": 8863,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/DeploymentManager.tsx",
+      "size": 15004,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/EditorTabs.tsx",
+      "size": 2663,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/EnhancedAIChat.tsx",
+      "size": 24593,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/EnhancedFileExplorer.tsx",
+      "size": 10506,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/EnhancedPreview.tsx",
+      "size": 11873,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/FileExplorer.tsx",
+      "size": 6931,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/GitHubImporter.tsx",
+      "size": 6489,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/GlobalSearch.tsx",
+      "size": 11341,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/LivePreview.tsx",
+      "size": 6495,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/MonacoEditor.tsx",
+      "size": 4330,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ProjectHistory.tsx",
+      "size": 6309,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/StatusBar.tsx",
+      "size": 3000,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/Terminal.tsx",
+      "size": 9044,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/dashboard/AIKeysManager.tsx",
+      "size": 15129,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/dashboard/AppSidebar.tsx",
+      "size": 8547,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/dashboard/ConnectorsPanel.tsx",
+      "size": 10568,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/dashboard/HomeContent.tsx",
+      "size": 11931,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/dashboard/SettingsPanel.tsx",
+      "size": 7528,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/github/GitCommitPanel.tsx",
+      "size": 11149,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/github/GitHubManager.tsx",
+      "size": 14233,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/github/GitSyncNotification.tsx",
+      "size": 3205,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/github/index.ts",
+      "size": 161,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/accordion.tsx",
+      "size": 1977,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/alert-dialog.tsx",
+      "size": 4420,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/alert.tsx",
+      "size": 1584,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/aspect-ratio.tsx",
+      "size": 140,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/avatar.tsx",
+      "size": 1405,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/badge.tsx",
+      "size": 1128,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/breadcrumb.tsx",
+      "size": 2701,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "size": 1901,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/calendar.tsx",
+      "size": 2620,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "size": 1877,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/carousel.tsx",
+      "size": 6210,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/chart.tsx",
+      "size": 10466,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/checkbox.tsx",
+      "size": 1056,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/collapsible.tsx",
+      "size": 315,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/command.tsx",
+      "size": 4879,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/context-menu.tsx",
+      "size": 7246,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "size": 3835,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/drawer.tsx",
+      "size": 3007,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "size": 7295,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/form.tsx",
+      "size": 4085,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/hover-card.tsx",
+      "size": 1184,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/input-otp.tsx",
+      "size": 2154,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/input.tsx",
+      "size": 791,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/label.tsx",
+      "size": 710,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/menubar.tsx",
+      "size": 7974,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/navigation-menu.tsx",
+      "size": 5046,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/pagination.tsx",
+      "size": 2751,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/popover.tsx",
+      "size": 1230,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/progress.tsx",
+      "size": 777,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/radio-group.tsx",
+      "size": 1467,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/resizable.tsx",
+      "size": 1709,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/scroll-area.tsx",
+      "size": 1642,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/select.tsx",
+      "size": 5615,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/separator.tsx",
+      "size": 756,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/sheet.tsx",
+      "size": 4250,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/sidebar.tsx",
+      "size": 23367,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/skeleton.tsx",
+      "size": 261,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/slider.tsx",
+      "size": 1077,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/sonner.tsx",
+      "size": 786,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/switch.tsx",
+      "size": 1139,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/table.tsx",
+      "size": 2765,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/tabs.tsx",
+      "size": 1883,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/textarea.tsx",
+      "size": 772,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/toast.tsx",
+      "size": 4845,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/toaster.tsx",
+      "size": 772,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/toggle-group.tsx",
+      "size": 1739,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/toggle.tsx",
+      "size": 1435,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/tooltip.tsx",
+      "size": 1145,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/components/ui/use-toast.ts",
+      "size": 82,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/use-mobile.tsx",
+      "size": 565,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/use-toast.ts",
+      "size": 3895,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useAuth.tsx",
+      "size": 1560,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useCollaboration.tsx",
+      "size": 4737,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useConnectors.tsx",
+      "size": 10163,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useDebounce.tsx",
+      "size": 385,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useGitHub.tsx",
+      "size": 20554,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useProject.tsx",
+      "size": 7877,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useProjectVersions.tsx",
+      "size": 4113,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/hooks/useThrottle.tsx",
+      "size": 432,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/index.css",
+      "size": 4399,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/integrations/lovable/index.ts",
+      "size": 952,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/integrations/supabase/client.ts",
+      "size": 590,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/integrations/supabase/types.ts",
+      "size": 16171,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "size": 166,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 158,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/pages/Auth.tsx",
+      "size": 14940,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/pages/Dashboard.tsx",
+      "size": 4381,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/pages/Index.tsx",
+      "size": 31828,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/pages/NotFound.tsx",
+      "size": 739,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "size": 38,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/config.toml",
+      "size": 130,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/functions/ai-generate-code/index.ts",
+      "size": 4620,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/functions/deploy-project/index.ts",
+      "size": 8143,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250727052508-79795276-ecfd-499a-a1fe-38816fa5a768.sql",
+      "size": 4905,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250727052541-e468ffe5-0598-4f05-b556-13df9e0f5470.sql",
+      "size": 663,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250730030729-32a05f45-8e97-4883-a4cf-d294466993e9.sql",
+      "size": 7409,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250730031558-c415af9d-8f6f-4ee2-8373-e2d3a1e39d2f.sql",
+      "size": 931,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250731025108_47b46240-f6fe-4bbe-9c5b-c12628a6d060.sql",
+      "size": 1254,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20250731025134_00ee6443-eb2f-47d2-9e1a-8b773ea6651b.sql",
+      "size": 1219,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20260119135404_d3c65352-534a-4e00-befd-61969e883b50.sql",
+      "size": 9962,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20260420232854_746e5f43-92f6-4a54-a302-4776435ae998.sql",
+      "size": 133,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20260420235014_f24e0759-7a1d-48cf-8dd9-2fffb442bb8e.sql",
+      "size": 1579,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20260426022338_9be1c3b9-b961-4265-8bfb-fe7f62bf3a52.sql",
+      "size": 1299,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "supabase/migrations/20260426032109_d7e08054-e67d-4d1f-a971-aee8b22abc49.sql",
+      "size": 743,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "tailwind.config.ts",
+      "size": 4046,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "tsconfig.app.json",
+      "size": 635,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 396,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "tsconfig.node.json",
+      "size": 481,
+      "contentType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 471,
+      "contentType": "application/octet-stream",
+      "binary": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+INSERT INTO storage.buckets (id, name, public) VALUES ('deployments', 'deployments', true) ON CONFLICT (id) DO UPDATE SET public = true;
+DO $$ BEGIN CREATE POLICY "Public can read deployments" ON storage.objects FOR SELECT USING (bucket_id = 'deployments'); EXCEPTION WHEN duplicate_object THEN NULL; END $$;
+DO $$ BEGIN CREATE POLICY "Authenticated can upload deployments" ON storage.objects FOR INSERT WITH CHECK (bucket_id = 'deployments' AND auth.role() = 'authenticated'); EXCEPTION WHEN duplicate_object THEN NULL; END $$;
+DO $$ BEGIN CREATE POLICY "Authenticated can update deployments" ON storage.objects FOR UPDATE USING (bucket_id = 'deployments' AND auth.role() = 'authenticated'); EXCEPTION WHEN duplicate_object THEN NULL; END $$;

@@ -1,0 +1,7 @@
+project_id = "ngoduvxexdfcwllkyemj"
+
+[functions.ai-generate-code]
+verify_jwt = false
+
+[functions.deploy-project]
+verify_jwt = true
